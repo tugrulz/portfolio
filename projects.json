@@ -1,5 +1,22 @@
 [
   {
+    "id": "capital-rush",
+    "title": "Capital Rush",
+    "category": "Games",
+    "pitch": "A typing race: countries light up on the map and you type the capital before time runs out. 197 states, sprint, continent and daily modes, in English or Turkish.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "Typing game",
+      "Bilingual"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/capital-rush/",
+    "repo": "https://github.com/tugrulz/capital-rush",
+    "private": false
+  },
+  {
     "id": "distances-lie",
     "title": "Distances Lie",
     "category": "Web",
