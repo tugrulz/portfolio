@@ -1,5 +1,22 @@
 [
   {
+    "id": "water-wars",
+    "title": "Water Wars",
+    "category": "Web",
+    "pitch": "An atlas of 11 shared river basins and their dam disputes, from the Euphrates and Tigris to the Nile and the Indus, with treaties, dated events and each side's position.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "Data journalism",
+      "Bilingual"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/water-wars/",
+    "repo": "https://github.com/tugrulz/water-wars",
+    "private": false
+  },
+  {
     "id": "which-flight",
     "title": "Which Flight?",
     "category": "Games",
