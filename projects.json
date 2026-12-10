@@ -1,5 +1,22 @@
 [
   {
+    "id": "chokepoints",
+    "title": "Chokepoints",
+    "category": "Web",
+    "pitch": "An interactive atlas of 14 maritime chokepoints, from Hormuz to the Turkish Straits, with oil flows, key incidents and the detour if each one closes.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "EIA data",
+      "Bilingual"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/chokepoints/",
+    "repo": "https://github.com/tugrulz/chokepoints",
+    "private": false
+  },
+  {
     "id": "state-cards",
     "title": "State Cards",
     "category": "Games",
