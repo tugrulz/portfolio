@@ -1,5 +1,22 @@
 [
   {
+    "id": "pipelines",
+    "title": "Pipelines",
+    "category": "Web",
+    "pitch": "An atlas of 26 gas and oil pipelines and 9 LNG terminals supplying Europe and Türkiye, from TANAP to Nord Stream, with a year slider and Russian-route capacity over time.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "Energy",
+      "Bilingual"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/pipelines/",
+    "repo": "https://github.com/tugrulz/pipelines",
+    "private": false
+  },
+  {
     "id": "atlas-run",
     "title": "Atlas Run",
     "category": "Games",
