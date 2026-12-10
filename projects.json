@@ -1,5 +1,22 @@
 [
   {
+    "id": "ferry-captain",
+    "title": "Ferry Captain / Vapur Kaptanı",
+    "category": "Games",
+    "pitch": "An original pixel-art game: steer a ferry across the Bosphorus against the current and tanker traffic, and dock gently on six real routes from Eminönü to Anadolu Kavağı.",
+    "tags": [
+      "JavaScript",
+      "Canvas",
+      "WebAudio",
+      "Bilingual"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/ferry-captain/",
+    "repo": "https://github.com/tugrulz/ferry-captain",
+    "private": false
+  },
+  {
     "id": "odd-borders",
     "title": "Odd Borders",
     "category": "Games",
