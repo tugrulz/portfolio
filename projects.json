@@ -1,5 +1,22 @@
 [
   {
+    "id": "komsular",
+    "title": "Komşular",
+    "category": "Web",
+    "pitch": "Türkiye and its 13 land and sea neighbours compared one stat at a time: 26 World Bank indicators, each with a map, a ranking and the year of the data.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "World Bank API",
+      "Python"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/komsular/",
+    "repo": "https://github.com/tugrulz/komsular",
+    "private": false
+  },
+  {
     "id": "secim-haritasi",
     "title": "Seçim Haritası",
     "category": "Web",
