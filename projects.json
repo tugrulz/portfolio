@@ -1,5 +1,22 @@
 [
   {
+    "id": "stay-counter",
+    "title": "Stay Counter",
+    "category": "Tools",
+    "pitch": "A Schengen 90/180-day calculator that follows the EU rules and their worked examples, plans the longest safe trip, and keeps your dates on your device. Works offline.",
+    "tags": [
+      "JavaScript",
+      "PWA",
+      "Node tests",
+      "Bilingual"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/stay-counter/",
+    "repo": "https://github.com/tugrulz/stay-counter",
+    "private": false
+  },
+  {
     "id": "water-wars",
     "title": "Water Wars",
     "category": "Web",
