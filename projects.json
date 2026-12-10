@@ -1,5 +1,22 @@
 [
   {
+    "id": "map-jigsaw",
+    "title": "Map Jigsaw",
+    "category": "Games",
+    "pitch": "Drag countries, or Türkiye's 81 provinces, onto a blank map. Seven regional puzzles, an Aegean and Marmara set, and a daily challenge with best times.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "Puzzle",
+      "Bilingual"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/map-jigsaw/",
+    "repo": "https://github.com/tugrulz/map-jigsaw",
+    "private": false
+  },
+  {
     "id": "ferry-captain",
     "title": "Ferry Captain / Vapur Kaptanı",
     "category": "Games",
