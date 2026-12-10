@@ -1,5 +1,22 @@
 [
   {
+    "id": "state-cards",
+    "title": "State Cards",
+    "category": "Games",
+    "pitch": "A stat-battle card game: 120 countries, six real World Bank figures each, against the computer or as a daily deal of ten.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "World Bank API",
+      "Python"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/state-cards/",
+    "repo": "https://github.com/tugrulz/state-cards",
+    "private": false
+  },
+  {
     "id": "il-avi",
     "title": "İl Avı",
     "category": "Games",
