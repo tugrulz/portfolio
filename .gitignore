@@ -1,0 +1,11 @@
+# Each of these is its own repo and site
+earthquake/
+lost-nations/
+press/
+sanctions/
+il-avi/
+climate-clue/
+capital-moves/
+# Unpublished research cards and review notes stay local
+projects-private.json
+REVIEW.md

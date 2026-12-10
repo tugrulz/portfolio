@@ -1,0 +1,381 @@
+[
+  {
+    "id": "il-avi",
+    "title": "İl Avı",
+    "category": "Games",
+    "pitch": "A daily game: guess five Turkish provinces from their outline, with distance, direction and region hints. Turkish and English.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "TopoJSON",
+      "Daily game"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/il-avi/",
+    "repo": "https://github.com/tugrulz/il-avi",
+    "private": false
+  },
+  {
+    "id": "climate-clue",
+    "title": "Climate Clue",
+    "category": "Games",
+    "pitch": "Guess the city from its climate chart. 187 cities with real 1991–2020 monthly averages from Open-Meteo, in multiple-choice or map-click mode.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "Open-Meteo",
+      "Python"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/climate-clue/",
+    "repo": "https://github.com/tugrulz/climate-clue",
+    "private": false
+  },
+  {
+    "id": "capital-moves",
+    "title": "Capital Moves",
+    "category": "Web",
+    "pitch": "An animated world map of 47 countries that moved their capital, from İstanbul to Ankara to Nusantara, each checked against its Wikipedia source.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "Data journalism"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/capital-moves/",
+    "repo": "https://github.com/tugrulz/capital-moves",
+    "private": false
+  },
+  {
+    "id": "caption",
+    "title": "Caption",
+    "category": "Games",
+    "pitch": "A daily map-guessing game: one unlabelled world map of a real statistic a day, four options, two hints, and a shareable result. 58 maps built from World Bank and Our World in Data sources.",
+    "tags": [
+      "d3",
+      "JavaScript",
+      "Open data"
+    ],
+    "status": "Live",
+    "live": "https://tugrulz.github.io/caption/",
+    "repo": "https://github.com/tugrulz/caption",
+    "image": null,
+    "private": false
+  },
+  {
+    "id": "press-room",
+    "title": "Press Room",
+    "category": "Games",
+    "pitch": "A football press-conference simulator: manage a fictional club through a 14-week season and survive the journalists. Fully playable offline, with optional live AI journalists using your own Anthropic key.",
+    "tags": [
+      "JavaScript",
+      "Claude API",
+      "Canvas"
+    ],
+    "status": "Live",
+    "live": "https://tugrulz.github.io/press/",
+    "repo": "https://github.com/tugrulz/press",
+    "image": null,
+    "private": false
+  },
+  {
+    "id": "lost-nations",
+    "title": "The Lost Nations Bureau",
+    "category": "Games",
+    "pitch": "A case-file puzzle museum of 22 countries that no longer exist: read the clues, identify the nation, solve jigsaw, map and timeline puzzles, and add the exhibit to your museum.",
+    "tags": [
+      "d3",
+      "SVG",
+      "JavaScript"
+    ],
+    "status": "Live",
+    "live": "https://tugrulz.github.io/lost-nations/",
+    "repo": "https://github.com/tugrulz/lost-nations",
+    "image": null,
+    "private": false
+  },
+  {
+    "id": "earthquake",
+    "title": "Deprem ve Nüfus",
+    "category": "Web",
+    "pitch": "A bilingual map of earthquake hazard and population across Türkiye's 81 provinces, using AFAD's 2018 hazard map, TÜİK population and a century of USGS earthquakes.",
+    "tags": [
+      "d3",
+      "Python",
+      "Turkish / English"
+    ],
+    "status": "Live",
+    "live": "https://tugrulz.github.io/earthquake/",
+    "repo": "https://github.com/tugrulz/earthquake",
+    "image": null,
+    "private": false
+  },
+  {
+    "id": "sanctions",
+    "title": "Sanctions Web",
+    "category": "Web",
+    "pitch": "Who sanctions whom: active sanctions regimes from the UN, EU, US, UK and others as a network, a world map and a timeline, each with an official source link.",
+    "tags": [
+      "d3",
+      "Python",
+      "Open data"
+    ],
+    "status": "Live",
+    "live": "https://tugrulz.github.io/sanctions/",
+    "repo": "https://github.com/tugrulz/sanctions",
+    "image": null,
+    "private": false
+  },
+  {
+    "id": "quota-queue",
+    "title": "Quota Queue",
+    "category": "Tools",
+    "pitch": "A local queue for running Claude Code tasks unattended overnight, one after another, until a deadline or the usage limit, with a small web UI and safe-by-default permissions.",
+    "tags": [
+      "Python",
+      "Claude Code"
+    ],
+    "status": "Local tool",
+    "live": null,
+    "repo": null,
+    "image": null,
+    "private": false
+  },
+  {
+    "id": "interrail-simulator",
+    "title": "Interrail Simulator",
+    "category": "Games",
+    "pitch": "A cozy browser game about backpacking across Europe on a rail pass: plan routes, walk through stations in first person, catch your train and ride it through procedurally generated landscapes.",
+    "tags": [
+      "three.js",
+      "JavaScript",
+      "Procedural audio"
+    ],
+    "status": "Live (later versions continue as Bestrail)",
+    "image": "img/interrail.jpg",
+    "live": "https://tugrulz.github.io/interrail/",
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "bestrail",
+    "title": "Bestrail",
+    "category": "Games",
+    "pitch": "A European rail-travel game that merges three earlier versions: a 3D map of 74 cities and 191 routes, activities in every city, a split-flap departures board and 3D rides.",
+    "tags": [
+      "three.js",
+      "Vite",
+      "JavaScript"
+    ],
+    "status": "Active",
+    "image": "img/bestrail.jpg",
+    "live": "https://tugrulcan.com/bestrail/",
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "schengen-simulator",
+    "title": "Schengen Simulator",
+    "category": "Games",
+    "pitch": "A satirical visa-desk game in which you play the visa officer. Interactive story chapters, a poster and share videos; available in English and Turkish.",
+    "tags": [
+      "HTML",
+      "JavaScript",
+      "Interactive story",
+      "EN / TR"
+    ],
+    "status": "Live",
+    "image": "img/schengen.jpg",
+    "live": "https://tugrulcan.com/schengen/",
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "cimbom-striker",
+    "title": "Cimbom Striker",
+    "category": "Games",
+    "pitch": "An original NES-style football game with cinematic commands, telling the story of Galatasaray from 1999 to 2001 and Turkey at the 2002 World Cup. All pixel art and chiptune music are original.",
+    "tags": [
+      "JavaScript",
+      "Canvas",
+      "Chiptune",
+      "Android wrapper",
+      "EN / TR"
+    ],
+    "status": "Playable (single-file build)",
+    "image": "img/cimbom.jpg",
+    "live": null,
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "congress-of-berlin",
+    "title": "Congress of Berlin, 1878",
+    "category": "Games",
+    "pitch": "A map-drawing game: draw Balkan borders over the 1878 ethnic map, sign the treaty, then watch 1878 to 1914 unfold as an animated history with a graded verdict.",
+    "tags": [
+      "three.js",
+      "Vite",
+      "Vitest"
+    ],
+    "status": "Live",
+    "image": "img/berlin.jpg",
+    "live": "https://tugrulcan.com/berlin/",
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "potsdam-1945",
+    "title": "Potsdam, 1945",
+    "category": "Games",
+    "pitch": "A sequel in the same map-drawing format: redraw the borders of Central Europe in July 1945, then watch 1945 to 1990 play out and receive a graded Verdict of History.",
+    "tags": [
+      "three.js",
+      "Vite"
+    ],
+    "status": "Live",
+    "image": "img/potsdam.jpg",
+    "live": null,
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "sykes-picot",
+    "title": "Sykes-Picot: A Game of Borders",
+    "category": "Games",
+    "pitch": "The map-drawing game family gathered into one codebase with several campaigns, including a non-commercial fan campaign set in a fantasy world.",
+    "tags": [
+      "three.js",
+      "Vite",
+      "Python map tools"
+    ],
+    "status": "In development",
+    "image": "img/sykes-picot.jpg",
+    "live": null,
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "neogame",
+    "title": "NEOGAME",
+    "category": "Games",
+    "pitch": "A single-player space strategy game in the spirit of OGame, rendered as a live 3D star cluster: build, research, raid and colonise while AI empires do the same.",
+    "tags": [
+      "three.js",
+      "Vite",
+      "Node test runner"
+    ],
+    "status": "Live",
+    "image": "img/neogame.jpg",
+    "live": "https://tugrulcan.com/neogame/",
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "limit-arena",
+    "title": "Limit Arena",
+    "category": "Games",
+    "pitch": "A multiplayer hero-drafting game: ban and pick from 20 heroes, set a formation, then fight a side-view Active Time Battle in 3D. Also runs as a static site with peer-to-peer play.",
+    "tags": [
+      "three.js",
+      "Node.js",
+      "WebSockets",
+      "ELO ladder"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulz.github.io/arena/",
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "harita-videolari",
+    "title": "Map Videos pipeline",
+    "category": "Videos",
+    "pitch": "Turkish-language geopolitics and geography videos with 3D relief maps in a Caspian-Report-like style, produced by a scripted pipeline (narration, alignment, rendering) with a long video plus vertical Shorts for each topic.",
+    "tags": [
+      "Python",
+      "Remotion",
+      "WebGL",
+      "TTS",
+      "ffmpeg"
+    ],
+    "status": "Ongoing series (many episode folders)",
+    "image": "img/harita.jpg",
+    "live": null,
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "geopolitics-studio",
+    "title": "Geopolitics Studio",
+    "category": "Videos",
+    "pitch": "A Claude Code skill and toolkit that packages the map-video pipeline: a Python video engine, a Remotion and three.js satellite-map renderer, and shot-list templates.",
+    "tags": [
+      "Python",
+      "Remotion",
+      "three.js",
+      "Claude Code skill"
+    ],
+    "status": "Snapshot of the production pipeline",
+    "image": null,
+    "live": null,
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "t212-analyst",
+    "title": "T212 Analyst",
+    "category": "Tools",
+    "pitch": "A local stock-analysis dashboard for beginner investors: read-only portfolio view, market data, risk and valuation panels, hover glossary, a learning course and optional AI-written reports. Educational, not financial advice.",
+    "tags": [
+      "Python",
+      "FastAPI",
+      "JavaScript",
+      "Claude Code"
+    ],
+    "status": "Works locally",
+    "image": null,
+    "live": null,
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "mylists",
+    "title": "MyLists",
+    "category": "Web",
+    "pitch": "A personal lists site with pages for things like food, games, articles, watchlists and hobbies, installable as a web app with offline support.",
+    "tags": [
+      "HTML",
+      "JavaScript",
+      "PWA",
+      "Service worker",
+      "SQL backend setup"
+    ],
+    "status": "Personal use",
+    "image": null,
+    "live": null,
+    "repo": null,
+    "private": false
+  },
+  {
+    "id": "schengen-android",
+    "title": "Schengen Simulator for Android",
+    "category": "Web",
+    "pitch": "A full-screen WebView wrapper that opens the live Schengen Simulator and keeps a cached copy for offline use, so site updates reach the app without a new release.",
+    "tags": [
+      "Android",
+      "Java",
+      "Gradle",
+      "WebView"
+    ],
+    "status": "Built",
+    "image": null,
+    "live": null,
+    "repo": null,
+    "private": false
+  }
+]

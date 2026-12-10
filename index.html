@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Things I built with Claude</title>
+<meta name="description" content="A portfolio of games, research tools, videos and web projects built together with Claude.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c8502d'/%3E%3Cpath d='M9 22V10l7 8 7-8v12' stroke='%23fff' stroke-width='2.5' fill='none' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Hanken+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <span class="mark">Portfolio</span>
+  <button id="theme" class="ghost" type="button" aria-label="Toggle light and dark theme">Theme</button>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">Built with Claude</p>
+    <h1>Things I built <em>with Claude</em></h1>
+    <p class="lede">Games, research tools, videos and small web apps, each made in a long conversation between a person with an idea and an AI that writes, tests and refines the code.</p>
+    <!-- PLACEHOLDER: replace the line below with your name and a short bio before publishing. -->
+  </section>
+
+  <section class="controls" aria-label="Filters">
+    <div class="chips" role="group" aria-label="Filter by category" id="chips"></div>
+  </section>
+  <p class="count" id="count" aria-live="polite"></p>
+
+  <section class="grid" id="grid"></section>
+</main>
+
+<footer>
+  <p>Built as a static page: <code>index.html</code>, <code>css/style.css</code> and <code>projects.json</code>.</p>
+</footer>
+<noscript><p class="noscript">This page needs JavaScript to list the projects.</p></noscript>
+<script>
+(function(){
+  var CATS=["All","Games","Videos","Tools","Web"];
+  var state={cat:"All",priv:false,data:[]};
+  var grid=document.getElementById("grid"),chips=document.getElementById("chips"),count=document.getElementById("count"),pv=document.getElementById("showPrivate");
+  var ICON={Games:"▶",Research:"∴",Videos:"◉",Tools:"⚙",Web:"▤"};
+
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  function link(href,label,cls){var a=el("a",cls||"btn",label);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a;}
+
+  function card(p){
+    var a=el("article","card cat-"+p.category.toLowerCase());
+    var m=el("div","media");
+    if(p.image){var i=new Image();i.src=p.image;i.alt="Screenshot of "+p.title;i.loading="lazy";i.width=960;i.height=540;m.appendChild(i);}
+    else{m.classList.add("ph");m.appendChild(el("span","glyph",ICON[p.category]||"●"));m.appendChild(el("span","phlabel",p.category));}
+    if(p.private)m.appendChild(el("span","badge","Private"));
+    a.appendChild(m);
+    var b=el("div","body");
+    b.appendChild(el("p","kicker",p.category+" · "+p.status));
+    b.appendChild(el("h2",null,p.title));
+    b.appendChild(el("p","pitch",p.pitch));
+    var ul=el("ul","tags");p.tags.forEach(function(t){ul.appendChild(el("li",null,t));});b.appendChild(ul);
+    var l=el("div","links");
+    if(p.live)l.appendChild(link(p.live,"Live ↗"));
+    if(p.repo)l.appendChild(link(p.repo,"Repo","btn alt"));
+    if(!p.live&&!p.repo)l.appendChild(el("span","nolink","No public link"));
+    b.appendChild(l);a.appendChild(b);return a;
+  }
+
+  function render(){
+    var list=state.data.filter(function(p){return (state.priv||!p.private)&&(state.cat==="All"||p.category===state.cat);});
+    grid.textContent="";list.forEach(function(p){grid.appendChild(card(p));});
+    count.textContent=list.length+" project"+(list.length===1?"":"s");
+    if(!list.length)grid.appendChild(el("p","empty","Nothing here yet."));
+    Array.prototype.forEach.call(chips.children,function(c){c.setAttribute("aria-pressed",String(c.dataset.cat===state.cat));});
+  }
+
+  CATS.forEach(function(c){var b=el("button","chip",c);b.type="button";b.dataset.cat=c;b.onclick=function(){state.cat=c;render();};chips.appendChild(b);});
+  if(pv)pv.onchange=function(){state.priv=pv.checked;render();};
+
+  fetch("projects.json").then(function(r){return r.json();}).then(function(d){state.data=d;render();}).catch(function(){grid.appendChild(el("p","empty","Could not load projects.json (serve this folder over http)."));});
+
+  var root=document.documentElement,btn=document.getElementById("theme");
+  try{var s=localStorage.getItem("theme");if(s)root.setAttribute("data-theme",s);}catch(e){}
+  btn.onclick=function(){
+    var cur=root.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+    var n=cur==="dark"?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("theme",n);}catch(e){}
+  };
+})();
+</script>
+</body>
+</html>
