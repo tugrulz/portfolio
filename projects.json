@@ -1,5 +1,22 @@
 [
   {
+    "id": "atlas-run",
+    "title": "Atlas Run",
+    "category": "Games",
+    "pitch": "A ten-minute roguelike: lead a randomly drawn country through 12 years of events, where its real World Bank figures become your powers. Daily run and unlockable policies.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "Roguelike",
+      "Bilingual"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/atlas-run/",
+    "repo": "https://github.com/tugrulz/atlas-run",
+    "private": false
+  },
+  {
     "id": "stay-counter",
     "title": "Stay Counter",
     "category": "Tools",
