@@ -1,5 +1,22 @@
 [
   {
+    "id": "jeopolitik-sozluk",
+    "title": "Jeopolitik Sözlük",
+    "category": "Web",
+    "pitch": "A Turkish-first glossary of 53 geopolitics terms, from Montrö to Mavi Vatan, each with a neutral definition, a mini-map and sources. Turkish and English.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "Reference",
+      "Bilingual"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/jeopolitik-sozluk/",
+    "repo": "https://github.com/tugrulz/jeopolitik-sozluk",
+    "private": false
+  },
+  {
     "id": "capital-rush",
     "title": "Capital Rush",
     "category": "Games",
