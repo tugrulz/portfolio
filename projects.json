@@ -1,5 +1,22 @@
 [
   {
+    "id": "secim-haritasi",
+    "title": "Seçim Haritası",
+    "category": "Web",
+    "pitch": "Turkish election results by province from 2002 to 2023, with a year slider, swing mode and party-share maps. Built from Wikipedia tables and checked against the national totals.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "Python",
+      "Election data"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/secim-haritasi/",
+    "repo": "https://github.com/tugrulz/secim-haritasi",
+    "private": false
+  },
+  {
     "id": "map-jigsaw",
     "title": "Map Jigsaw",
     "category": "Games",
