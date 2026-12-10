@@ -1,5 +1,22 @@
 [
   {
+    "id": "odd-borders",
+    "title": "Odd Borders",
+    "category": "Games",
+    "pitch": "Real or fake? A daily game of strange borders, from Baarle-Hertog to the Tomb of Suleyman Shah, plus a map of 38 real oddities, each with its source.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "Daily game",
+      "Bilingual"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/odd-borders/",
+    "repo": "https://github.com/tugrulz/odd-borders",
+    "private": false
+  },
+  {
     "id": "jeopolitik-sozluk",
     "title": "Jeopolitik Sözlük",
     "category": "Web",
