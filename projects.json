@@ -1,5 +1,22 @@
 [
   {
+    "id": "distances-lie",
+    "title": "Distances Lie",
+    "category": "Web",
+    "pitch": "An interactive explainer on map projections: drag Greenland to the equator, morph between six projections, and compare straight lines with true shortest routes.",
+    "tags": [
+      "JavaScript",
+      "D3",
+      "d3-geo-projection",
+      "Bilingual"
+    ],
+    "status": "Live",
+    "image": null,
+    "live": "https://tugrulcan.com/distances-lie/",
+    "repo": "https://github.com/tugrulz/distances-lie",
+    "private": false
+  },
+  {
     "id": "chokepoints",
     "title": "Chokepoints",
     "category": "Web",
